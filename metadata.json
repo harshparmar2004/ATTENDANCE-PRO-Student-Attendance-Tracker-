@@ -1,0 +1,5 @@
+{
+  "name": "Student Attendance Calendar",
+  "description": "A simple attendance tracker for engineering students to monitor their subject-wise attendance and ensure they maintain a minimum of 75%.",
+  "requestFramePermissions": []
+}
